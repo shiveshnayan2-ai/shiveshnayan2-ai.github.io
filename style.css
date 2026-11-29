@@ -210,7 +210,7 @@ body {
     padding: 70px 50px;
     display: flex;
     margin-bottom: 50px;
-    border-radius: 100px 0 100px 0;
+    border-radius: 200px 0 200px 0;
     flex-direction: column;
 }
 
@@ -513,11 +513,12 @@ body {
 @media (max-width:450px) {
     .first-b{
         max-height: 1100px;
+        border-radius: 100px 0 100px 0;
     }
     
 }
 
-@media (max-width: 350px) {
+/* @media (max-width: 350px) {
     .cont {
         flex-direction: column;
     }
@@ -552,8 +553,9 @@ body {
 
     .first-b {
         max-height: none;
+        border-radius: 50px 0 50px 0;
     }
-}
+} */
 
 @media (max-width:380px) {
     .first-b{
@@ -657,9 +659,14 @@ body {
     .first-b {
         height: auto;
         max-height: none;
+        border-radius: 50px 0 50px 0;
     }
 
     .second .three {
         margin-bottom: 35px;
+    }
+
+    .extra{
+        border-radius: 10% 10% 0% 0;
     }
 }
