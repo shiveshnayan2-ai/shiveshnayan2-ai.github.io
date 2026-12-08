@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Downloads</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f0f6ff;
+            color: #142b4a;
+        }
+
+        .download-section {
+            max-width: 1100px;
+            margin: 80px auto;
+            padding: 25px;
+        }
+
+        .heading {
+            margin-bottom: 40px;
+        }
+
+        .heading span {
+            color: #2875d9;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .heading h1 {
+            font-size: clamp(30px, 5vw, 45px);
+            margin: 12px 0;
+            font-weight: 800;
+            color: #102c50;
+        }
+
+        .heading p {
+            color: #71839c;
+            line-height: 1.7;
+            max-width: 550px;
+        }
+
+        .download-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+        }
+
+        .download-card {
+            background: #ffffff;
+            border: 1px solid #dce9fa;
+            border-radius: 16px;
+            padding: 25px;
+            transition: 0.3s ease;
+        }
+
+        .download-card:hover {
+            transform: translateY(-6px);
+            border-color: #6da8f5;
+            box-shadow: 0 15px 35px #2563eb18;
+        }
+
+        .card-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 25px;
+        }
+
+        .file-icon {
+            width: 55px;
+            height: 55px;
+            display: grid;
+            place-items: center;
+            background: #e5f0ff;
+            border-radius: 13px;
+            font-size: 26px;
+        }
+
+        .tag {
+            background: #e5f0ff;
+            color: #2463b5;
+            padding: 7px 12px;
+            border-radius: 30px;
+            font-size: 11px;
+            font-weight: 700;
+        }
+
+        .download-card h2 {
+            font-size: 19px;
+            margin-bottom: 9px;
+            color: #18395f;
+        }
+
+        .description {
+            color: #8192aa;
+            font-size: 13px;
+            line-height: 1.7;
+            margin-bottom: 22px;
+        }
+
+        .file-details {
+            display: flex;
+            gap: 18px;
+            color: #7187a3;
+            font-size: 12px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #e6eef9;
+        }
+
+        .download-btn {
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            width: 100%;
+            padding: 13px;
+            border-radius: 9px;
+            background: #2563c7;
+            color: white;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .download-btn:hover {
+            background: #174a9b;
+            box-shadow: 0 6px 18px #2563c744;
+        }
+
+        .download-btn span {
+            font-size: 18px;
+        }
+
+        .bottom-note {
+            margin-top: 30px;
+            padding: 18px;
+            background: #e2edff;
+            border: 1px solid #d0e1fa;
+            border-radius: 12px;
+            color: #315f9e;
+            font-size: 13px;
+            text-align: center;
+        }
+
+        .btn {
+            border: none;
+        }
+
+        .btn a {
+            text-decoration: none;
+            color: #ffffff;
+
+            font-weight: 600;
+        }
+
+        .back {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: fit-content;
+            padding: 12px 22px;
+            margin: 25px 0 0 25px;
+            background: #004fb6;
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 600;
+            border-radius: 10px;
+            transition: 0.3s ease;
+        }
+
+        .back:hover {
+            background: #2875d9;
+            transform: translateX(-4px);
+            box-shadow: 0 5px 15px #004fb633;
+        }
+
+        @media(max-width: 650px) {
+            .download-section {
+                margin: 35px auto;
+                padding: 18px;
+            }
+
+            .download-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <a href="index.html" class="back">⬅️Back</a>
+
+    <section class="download-section">
+
+        <div class="heading">
+            <span>Resources & Files</span>
+            <h1>Downloads</h1>
+            <p>
+                Explore our collection of resources, software,
+                documents and useful files in one place.
+            </p>
+        </div>
+
+        <div class="download-grid">
+
+            <div class="download-card">
+                <div class="card-top">
+                    <div class="file-icon">📦</div>
+                    <span class="tag">POPULAR</span>
+                </div>
+                <h2>Software Package</h2>
+                <p class="description">
+                    A complete collection of essential software
+                    files and resources.
+                </p>
+                <div class="file-details">
+                    <span>ZIP File</span>
+                    <span>100 MB</span>
+                    <span>v1.0</span>
+                </div>
+                <a href="#" class="download-btn">
+                    <span>↓</span> Download
+                </a>
+            </div>
+
+            <div class="download-card">
+                <div class="card-top">
+                    <div class="file-icon">📄</div>
+                    <span class="tag">DOCUMENT</span>
+                </div>
+                <h2>User Documentation</h2>
+                <p class="description">
+                    Detailed documentation and guides
+                    for getting started.
+                </p>
+                <div class="file-details">
+                    <span>PDF File</span>
+                    <!-- <span>12 MB</span>
+                    <span>v2.0</span> -->
+                </div>
+                <a href="user.html" class="download-btn btn"> ↓ Open</a>
+
+            </div>
+        </div>
+
+    </section>
+
+</body>
+
+</html>
