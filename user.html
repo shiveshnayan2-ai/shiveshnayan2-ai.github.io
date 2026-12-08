@@ -1,0 +1,632 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Features & Quality</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f5f8fd;
+    color: #183153;
+}
+
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 260px;
+    height: 100vh;
+    background: #ffffff;
+    border-right: 1px solid #e2eaf5;
+    padding: 30px 18px;
+    z-index: 100;
+}
+
+.brand {
+    font-size: 21px;
+    font-weight: 800;
+    color: #1554a3;
+    padding: 0 12px;
+    margin-bottom: 45px;
+}
+
+.brand span {
+    color: #3987ed;
+}
+
+.nav-title {
+    font-size: 10px;
+    font-weight: 700;
+    color: #91a2b9;
+    letter-spacing: 1.5px;
+    padding: 0 12px;
+    margin-bottom: 15px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.sidebar nav a {
+    text-decoration: none;
+    color: #687d98;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 13px 14px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: 0.25s;
+}
+
+.sidebar nav a:hover {
+    background: #edf4ff;
+    color: #2168c5;
+}
+
+.sidebar nav a:focus,
+.sidebar nav a:active {
+    background: #e4efff;
+    color: #1759ae;
+    outline: none;
+}
+
+.nav-icon {
+    font-size: 17px;
+}
+
+.sidebar-bottom {
+    position: absolute;
+    bottom: 25px;
+    left: 25px;
+    right: 25px;
+    padding: 15px;
+    background: #eff5ff;
+    border-radius: 10px;
+    font-size: 11px;
+    color: #58769c;
+    line-height: 1.7;
+}
+
+.main {
+    margin-left: 260px;
+    padding: 45px 55px;
+    max-width: 1500px;
+}
+
+.top-label {
+    color: #347bd1;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.hero {
+    padding: 45px 0 65px;
+    border-bottom: 1px solid #e1eaf5;
+    scroll-margin-top: 35px;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 5vw, 55px);
+    font-weight: 800;
+    line-height: 1.2;
+    color: #14345d;
+    margin: 18px 0;
+}
+
+.hero h1 span {
+    color: #347fe0;
+}
+
+.hero p {
+    max-width: 650px;
+    font-size: 15px;
+    line-height: 1.9;
+    color: #7588a2;
+}
+
+.hero-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 35px;
+}
+
+.stat {
+    background: white;
+    border: 1px solid #e2eaf5;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.stat h2 {
+    font-size: 25px;
+    color: #246dc4;
+    margin-bottom: 7px;
+}
+
+.stat p {
+    font-size: 11px;
+    color: #8495aa;
+}
+
+.section {
+    padding: 65px 0;
+    border-bottom: 1px solid #e1eaf5;
+    scroll-margin-top: 25px;
+}
+
+.section-heading {
+    margin-bottom: 30px;
+}
+
+.section-heading span {
+    font-size: 11px;
+    color: #4386d8;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.section-heading h2 {
+    font-size: 30px;
+    color: #18395f;
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: #8090a5;
+    font-size: 13px;
+    line-height: 1.8;
+    max-width: 650px;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.feature-card {
+    background: white;
+    border: 1px solid #e1eaf5;
+    border-radius: 13px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    border-color: #8ab9f2;
+    box-shadow: 0 12px 30px #246dc410;
+}
+
+.feature-icon {
+    width: 45px;
+    height: 45px;
+    background: #eaf2ff;
+    color: #347bd1;
+    border-radius: 11px;
+    display: grid;
+    place-items: center;
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+.feature-card h3 {
+    font-size: 16px;
+    color: #24466f;
+    margin-bottom: 10px;
+}
+
+.feature-card p {
+    font-size: 12px;
+    color: #8191a7;
+    line-height: 1.9;
+}
+
+.highlight {
+    margin-top: 25px;
+    padding: 23px;
+    border-radius: 12px;
+    background: linear-gradient(110deg, #e6f0ff, #f2f7ff);
+    border: 1px solid #d7e6fa;
+}
+
+.highlight h3 {
+    color: #245b9d;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.highlight p {
+    font-size: 12px;
+    color: #6984a5;
+    line-height: 1.8;
+}
+
+.quality-list {
+    display: grid;
+    gap: 13px;
+}
+
+.quality-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    background: white;
+    border: 1px solid #e1eaf5;
+    padding: 20px;
+    border-radius: 11px;
+}
+
+.check {
+    background: #e3f1ff;
+    color: #2873cb;
+    min-width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+}
+
+.quality-item h3 {
+    font-size: 14px;
+    margin-bottom: 6px;
+    color: #24466f;
+}
+
+.quality-item p {
+    font-size: 12px;
+    line-height: 1.7;
+    color: #8393a8;
+}
+
+.footer {
+    padding: 35px 0;
+    text-align: center;
+    color: #91a1b5;
+    font-size: 11px;
+}
+@media (max-width:1440px) {
+    .sidebar-bottom{
+        display: none;
+    }
+}
+@media(max-width: 900px) {
+    .sidebar {
+        width: 210px;
+    }
+
+    .main {
+        margin-left: 210px;
+        padding: 35px 25px;
+    }
+
+    .hero-stats {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media(max-width: 650px) {
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+        padding: 20px;
+        border-right: none;
+        border-bottom: 1px solid #e2eaf5;
+    }
+
+    .brand {
+        margin-bottom: 20px;
+    }
+
+    .sidebar nav {
+        flex-direction: row;
+        overflow-x: auto;
+        padding-bottom: 8px;
+    }
+
+    .sidebar nav a {
+        white-space: nowrap;
+        font-size: 11px;
+    }
+
+    .nav-title,
+    .sidebar-bottom {
+        display: none;
+    }
+
+    .main {
+        margin-left: 0;
+        padding: 25px 18px;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 35px 0;
+    }
+
+    .section {
+        padding: 45px 0;
+    }
+
+    .section-heading h2 {
+        font-size: 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<aside class="sidebar">
+
+    <div class="brand">TRA<span>VORA</span></div>
+
+    <div class="nav-title">EXPLORE</div>
+
+    <nav>
+        <a href="index.html">⬅️Back</a>
+        <a href="#overview"><span class="nav-icon">⌂</span> Overview</a>
+        <a href="#performance"><span class="nav-icon">⚡</span> Performance</a>
+        <a href="#security"><span class="nav-icon">◈</span> Security</a>
+        <a href="#quality"><span class="nav-icon">✦</span> Quality</a>
+        <a href="#reliability"><span class="nav-icon">◉</span> Reliability</a>
+        <a href="#compatibility"><span class="nav-icon">▣</span> Compatibility</a>
+        <a href="#support"><span class="nav-icon">♡</span> Support</a>
+    </nav>
+
+    <div class="sidebar-bottom">
+        <strong>TRAVORA</strong><br>
+        Everything designed with quality in mind.
+    </div>
+
+</aside>
+
+<main class="main">
+
+    <section class="hero" id="overview">
+        <span class="top-label">DISCOVER TRAVORA</span>
+
+        <h1>Built with purpose.<br>
+        Designed for <span>quality.</span></h1>
+
+        <p>
+            Discover everything that makes our platform different.
+            Explore its capabilities, performance, security,
+            reliability and the details that create a better experience.
+        </p>
+
+        <div class="hero-stats">
+            <div class="stat">
+                <h2>01</h2>
+                <p>Performance focused</p>
+            </div>
+
+            <div class="stat">
+                <h2>02</h2>
+                <p>Quality driven</p>
+            </div>
+
+            <div class="stat">
+                <h2>03</h2>
+                <p>User focused</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="performance">
+        <div class="section-heading">
+            <span>01 / PERFORMANCE</span>
+            <h2>Speed meets efficiency.</h2>
+            <p>
+                A smooth experience built around responsiveness,
+                efficient workflows and optimized performance.
+            </p>
+        </div>
+
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h3>Fast Experience</h3>
+                <p>Enjoy smooth interactions and responsive navigation throughout the platform.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">◉</div>
+                <h3>Optimized Workflow</h3>
+                <p>Keep your work organized with an efficient and easy-to-follow experience.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">↗</div>
+                <h3>Efficient Operations</h3>
+                <p>Designed to reduce unnecessary steps and make everyday tasks easier.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">▤</div>
+                <h3>Clean Interface</h3>
+                <p>A carefully structured interface that keeps important things accessible.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="security">
+        <div class="section-heading">
+            <span>02 / SECURITY</span>
+            <h2>Security comes first.</h2>
+            <p>
+                A security-conscious approach that puts privacy,
+                protection and responsible data handling at the center.
+            </p>
+        </div>
+
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🔒</div>
+                <h3>Privacy Focused</h3>
+                <p>Privacy-conscious design with attention to how information is handled.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🛡</div>
+                <h3>Protection</h3>
+                <p>Security-minded design practices to help protect platform resources.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="quality">
+        <div class="section-heading">
+            <span>03 / QUALITY</span>
+            <h2>Every detail matters.</h2>
+            <p>
+                Quality is more than appearance. It is the combination
+                of consistency, usability and thoughtful design.
+            </p>
+        </div>
+
+        <div class="quality-list">
+            <div class="quality-item">
+                <div class="check">✓</div>
+                <div>
+                    <h3>Consistent Design</h3>
+                    <p>Unified styling, spacing and components throughout the experience.</p>
+                </div>
+            </div>
+
+            <div class="quality-item">
+                <div class="check">✓</div>
+                <div>
+                    <h3>User-Friendly Interface</h3>
+                    <p>Simple navigation and clear information hierarchy.</p>
+                </div>
+            </div>
+
+            <div class="quality-item">
+                <div class="check">✓</div>
+                <div>
+                    <h3>Attention to Detail</h3>
+                    <p>Carefully considered layouts, typography and visual elements.</p>
+                </div>
+            </div>
+
+            <div class="quality-item">
+                <div class="check">✓</div>
+                <div>
+                    <h3>Responsive Design</h3>
+                    <p>Layouts designed to adapt to different screen sizes.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="highlight">
+            <h3>Quality in every interaction.</h3>
+            <p>
+                From the first impression to everyday use,
+                every element should contribute to a consistent experience.
+            </p>
+        </div>
+    </section>
+
+    <section class="section" id="reliability">
+        <div class="section-heading">
+            <span>04 / RELIABILITY</span>
+            <h2>Dependable by design.</h2>
+            <p>
+                Thoughtful structure and consistent behavior
+                help create an experience users can rely on.
+            </p>
+        </div>
+
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="feature-icon">◉</div>
+                <h3>Consistent Experience</h3>
+                <p>A familiar and predictable interface across different sections.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">✓</div>
+                <h3>Quality Checks</h3>
+                <p>Careful review of important elements and user-facing functionality.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="compatibility">
+        <div class="section-heading">
+            <span>05 / COMPATIBILITY</span>
+            <h2>Works across screens.</h2>
+            <p>
+                A flexible interface designed to adapt to
+                different devices and viewing environments.
+            </p>
+        </div>
+
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="feature-icon">▣</div>
+                <h3>Desktop Ready</h3>
+                <p>A spacious layout for larger screens and desktop environments.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">▯</div>
+                <h3>Mobile Friendly</h3>
+                <p>Responsive layouts that make navigation easier on smaller screens.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="support">
+        <div class="section-heading">
+            <span>06 / SUPPORT</span>
+            <h2>Here when you need it.</h2>
+            <p>
+                Access helpful information and guidance
+                whenever you need assistance.
+            </p>
+        </div>
+
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="feature-icon">?</div>
+                <h3>Help Resources</h3>
+                <p>Clear information to help users understand the platform.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">↻</div>
+                <h3>Updates</h3>
+                <p>Room for improvements, new capabilities and future enhancements.</p>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+</body>
+</html>
