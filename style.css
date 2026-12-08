@@ -93,6 +93,7 @@ body {
         transform 0.3s ease,
         color 0.3s ease,
         background-color 0.3s ease;
+    font-weight: 500;
 }
 
 .nav ul li a::after {
@@ -118,6 +119,7 @@ body {
     background-color: orange;
     color: black;
     transform: translateY(-3px);
+    font-weight: 700;
 }
 
 .nav ul li a.active::after {
@@ -162,6 +164,7 @@ body {
     padding-left: 15px;
     font-size: 5px;
     color: #f7f7f7;
+    font-weight: 400;
 }
 
 .r {
@@ -177,6 +180,7 @@ body {
 .main h1 {
     margin-left: 600px;
     margin-top: 50px;
+    font-weight: 600;
 }
 
 .extra {
@@ -219,6 +223,27 @@ body {
     font-size: 60px;
     font-weight: 900;
     margin-bottom: 40px;
+    position: relative;
+    display: flex;
+    z-index: 6;
+    flex-direction: column;
+}
+
+.first-b>h1 span {
+    font-family: "Gloria Hallelujah", cursive;
+    font-size: 60px;
+    font-weight: 900;
+    margin-bottom: 40px;
+    background-image: url("	https://odoocdn.com/openerp_website/static/src/img/graphics/circle.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.first-b>h1 svg {
+    position: absolute;
+    top: 30%;
+    width: 30%;
+    z-index: 1;
 }
 
 .cont {
@@ -295,7 +320,72 @@ body {
     font-weight: 300;
 }
 
+.download {
+    width: 100%;
+    height: 400px;
+    background-color: #f3f4f6;
+    flex-direction: column;
+    margin-top: 43px;
+    scroll-margin: 100px;
+    padding: 40px;
+    border-radius: 10% 2% 10% 2%;
+    position: relative;
+}
 
+
+.sticky {
+    width: 280px;
+    height: auto;
+    position: absolute;
+    top: 20px;
+    right: 50px;
+    filter: drop-shadow(8px 10px 8px #0008);
+    transition: transform 0.3s ease;
+    transform: rotate(3deg);
+    z-index: 2;
+}
+
+.sticky:hover {
+    transform: rotate(0deg) scale(1.05);
+}
+
+
+.download h1 {
+    margin-bottom: 30px;
+    margin-left: 40px;
+    font-weight: 600;
+}
+
+.download h3 {
+    margin-left: 40px;
+    margin-bottom: 40px;
+    font-weight: 300;
+}
+
+.second-part {
+    /* background-color: red; */
+    height: 50%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.download .download-btn {
+    font-size: 30px;
+    background: rgb(0, 109, 176);
+    padding: 50px 40px;
+    border-radius: 20px;
+    border: none;
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.download-btn>a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+}
 
 @media (max-width: 900px) {
     .nav {
@@ -406,6 +496,14 @@ body {
     .first-b h1 {
         font-size: 40px;
     }
+
+    .second-part a {
+        scale: .7;
+    }
+
+    .download h3 {
+        margin-bottom: -10px;
+    }
 }
 
 @media (max-width: 600px) {
@@ -505,62 +603,57 @@ body {
         font-size: 15px;
     }
 
-    .second{
+    .second {
         max-height: 1100px;
+    }
+
+    .download h1 {
+        scale: .7;
+        margin-left: 10px;
+        margin-bottom: -10px;
+        margin-top: 30px;
+    }
+
+    .download h3 {
+        scale: .8;
+        margin-left: 30px;
+        margin-bottom: -30px;
+    }
+
+    .download {
+        padding: 0;
+    }
+
+    .extra {
+        padding: 30px;
     }
 }
 
 @media (max-width:450px) {
-    .first-b{
+    .first-b {
         max-height: 1100px;
         border-radius: 100px 0 100px 0;
     }
-    
+
 }
 
-/* @media (max-width: 350px) {
-    .cont {
-        flex-direction: column;
-    }
-
-    .cont .first,
-    .cont .second {
-        width: 100%;
-        min-width: 0;
-        height: auto;
-        margin: 0;
-    }
-
-    .one,
-    .two,
-    .three {
-        width: 100%;
-        min-width: 0;
-        max-width: 100%;
-        height: max-content;
-        padding: 15px;
-        margin-bottom: 15px;
-    }
-
-    .three h3 {
-        width: 100%;
-        min-width: 0;
-        max-width: 100%;
-        font-size: 13px;
-        line-height: 1.5;
-        overflow-wrap: break-word;
-    }
-
-    .first-b {
-        max-height: none;
-        border-radius: 50px 0 50px 0;
-    }
-} */
-
 @media (max-width:380px) {
-    .first-b{
+    .first-b {
         max-height: 1200px;
     }
+
+    .download h1 {
+        scale: .7;
+        margin-bottom: -30px;
+    }
+
+    .download h3 {
+        scale: .6;
+        margin-left: 0;
+        margin-bottom: -50px;
+    }
+
+
 }
 
 @media (min-width: 1999px) {
@@ -666,7 +759,27 @@ body {
         margin-bottom: 35px;
     }
 
-    .extra{
+    .extra {
         border-radius: 10% 10% 0% 0;
+    }
+
+    /* body{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    } */
+
+    .download h3{
+        margin-bottom: -80px;
+    }
+
+    .download .download-btn{
+        scale: .6;
+    }
+}
+
+@media (max-width:1190px) {
+    .sticky {
+        display: none;
     }
 }
